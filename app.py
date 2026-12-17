@@ -23,7 +23,7 @@ def load_artifacts():
     return model, scaler
 
 
-st.set_page_title("Penguin Species Predictor")
+st.set_page_config(page_title="Penguin Species Predictor")
 st.title("Penguin Species Predictor")
 st.write("Enter the penguin measurements to predict its species.")
 
